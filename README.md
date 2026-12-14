@@ -1,47 +1,76 @@
-# 💬 Payamresan | Real-time Messenger Web App
+<p align="center"><img src="assets/banner.png" alt="Payamresan" width="100%"></p>
 
-> A modern web application for online chat — fast, simple, and built to scale.
+<p align="center">
+<a href="https://arshiahub.ir/payamresan"><img src="https://img.shields.io/badge/Live_Demo-arshiahub.ir-2F8CFF?style=for-the-badge" alt="Live demo"></a>
+<img src="https://img.shields.io/badge/Status-Beta-6D4AFF?style=for-the-badge" alt="Beta">
+<img src="https://img.shields.io/badge/PWA-Installable-22C5F0?style=for-the-badge" alt="PWA">
+</p>
 
-[![Live Demo](https://img.shields.io/badge/Live%20Demo-arshiahub.ir-0ea5e9?style=for-the-badge)](https://arshiahub.ir/payamresan/)
-[![PWA](https://img.shields.io/badge/PWA-Installable-8b5cf6?style=for-the-badge)](https://arshiahub.ir/?pwa=install&id=1784723209961)
+<p align="center"><b>English</b> · <a href="README.fa.md">فارسی</a></p>
 
-![PHP](https://img.shields.io/badge/PHP-777BB4?style=flat-square&logo=php&logoColor=white)
-![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white)
-![Ajax](https://img.shields.io/badge/Ajax-005A9C?style=flat-square)
+## About
 
----
+**Payamresan** is a Persian, right-to-left web messenger with private chats, groups, channels, calls, bots and built-in shops. It runs in the browser, installs as an app (PWA) and is built with PHP, MySQL and vanilla JavaScript.
 
-## ✨ About the Project
+> **Beta:** the project is under active development. Some features may change or contain bugs.
 
-**Payamresan** is a web-based platform for sending and receiving messages and managing conversations, designed with a focus on a smooth interface, high readability, and a professional user experience. The project includes user authentication, a conversation list, a live chat environment, and message storage in a database — with an architecture that makes it easy to add advanced features like notifications, file sharing, and online status later on.
+## Features
 
-> "This site isn't just a portfolio piece — the full project is available for handover and sale if you're interested."
-> — Arshia Rahnama
+### 💬 Messaging
+- Text, photos, videos, files, voice and video messages, stickers and GIFs
+- Reply, edit, delete, forward (many messages to many chats), pin and star
+- Reactions, polls, scheduled messages and threads
+- Formatting: bold, italic, strikethrough, spoiler, code, quotes and automatic links
+- Read receipts, typing indicator, online status and link previews
+- Unsent text is kept when the connection or session drops
 
-## 🎯 The Challenge
+### 👥 Groups and channels
+- Admin roles, custom admin titles and ownership transfer
+- Invite links, join requests and public directory
+- Slow mode, member restrictions and bans
+- Channel usernames and view counts
 
-Design a web messenger platform that is both intuitive and easy to use on the front end, while having a technically extensible structure for future growth.
+### 📞 Calls
+- One-to-one voice and video calls (WebRTC)
+- Group calls with LiveKit *(optional, requires a VPS)*
 
-## 🛠 The Solution
+### 🔐 Privacy and security
+- End-to-end encrypted secret chats *(one-to-one, text only)*
+- Two-step verification, app lock PIN and active session management
+- Last-seen and privacy controls, blocking and reporting
+- SMS one-time codes for sign-up and password recovery
 
-A modular architecture built around four core parts:
-- 🔐 User authentication and account management
-- 💬 Conversation list and live chat environment
-- 🗄️ Message storage in the database
-- ⚡ Fast communication between users via Ajax
+### 🎨 Personalization
+- Light and dark themes with multiple accent colors
+- Chat folders, archive, mute and saved messages
+- Profile photos, profile music and "now playing"
+- Live location sharing
 
-## 📈 The Result
+### 🧩 Platform
+- Built-in shops: products, orders, card-to-card and online payment
+- Bot API, admin panel and referral system
+- Push notifications
+- Optional WebSocket gateway for instant delivery (Node.js), with polling as fallback
+- Android wrapper configuration (TWA)
 
-A modern, lightweight, and extensible messenger web app that delivers a professional conversation-management experience — and stands as a practical showcase project in the field of communication systems development.
+## Tech stack
 
-## 🔗 Links
+| Layer | Technology |
+|---|---|
+| Backend | PHP, MySQL / MariaDB |
+| Frontend | HTML5, CSS3, vanilla JavaScript |
+| Real-time | Smart polling, WebSocket *(optional)* |
+| Calls | WebRTC, LiveKit |
+| App | PWA, Android TWA |
 
-- 🌐 [View the live project](https://arshiahub.ir/payamresan/)
-- 📲 [Install as a PWA](https://arshiahub.ir/?pwa=install&id=1784723209961)
+## Roadmap
 
----
+- [ ] Test group calls on real mobile networks and iOS
+- [ ] Build and test the Android app
+- [ ] Fix beta feedback and release a stable version
 
-<div align="center">Developed with ❤️ by <b>Arshia Rahnama</b></div>
+## Contact
+
+The full project is available for **handover and sale**. Try the [live demo](https://arshiahub.ir/payamresan) or visit [arshiahub.ir](https://arshiahub.ir).
+
+**Developer:** Arshia Rahnama
